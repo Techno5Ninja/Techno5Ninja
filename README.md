@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+</> Developer, Content Creator, Competitive Gamer, Religious Anime Watcher </>
 <!--
 **Techno5Ninja/Techno5Ninja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
